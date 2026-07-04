@@ -1,0 +1,27 @@
+<section class="categories">
+  <h2>Shop by Category</h2>
+
+  <p class="subtitle">Find your favourite products</p>
+
+  <div class="category-grid">
+    <div
+      class="category-card"
+      *ngFor="let category of categories"
+      (click)="selectCategory(category)"
+      [class.active]="selectedCategory === category.name"
+    >
+      <span class="icon">
+        {{ category.icon }}
+      </span>
+
+      <h3>
+        {{ category.name }}
+      </h3>
+    </div>
+  </div>
+
+  <p class="selected" *ngIf="selectedCategory">
+    Selected Category :
+    <strong>{{ selectedCategory }}</strong>
+  </p>
+</section>

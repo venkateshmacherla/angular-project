@@ -1,0 +1,49 @@
+<section class="contact">
+  <div class="contact-info">
+    <h2>Contact Us</h2>
+
+    <p class="info-msg">We'd love to hear from you. Feel free to contact us anytime.</p>
+
+    <div class="info">
+      <h4>📍 Address</h4>
+      <p>Jagtial, Telangana, India</p>
+    </div>
+
+    <div class="info">
+      <h4>📞 Phone</h4>
+      <p>+91 9390874320</p>
+    </div>
+
+    <div class="info">
+      <h4>📧 Email</h4>
+      <p>support@ecommerce.com</p>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h2>Send Message</h2>
+
+    <form (ngSubmit)="submitForm()">
+      <input type="text" placeholder="Full Name" [(ngModel)]="user.name" name="name" required />
+
+      <input
+        type="email"
+        placeholder="Email Address"
+        [(ngModel)]="user.email"
+        name="email"
+        required
+      />
+
+      <textarea
+        rows="6"
+        placeholder="Your Message"
+        [(ngModel)]="user.message"
+        name="message"
+        required
+      >
+      </textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>

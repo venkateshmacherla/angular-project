@@ -1,0 +1,14 @@
+<div class="card">
+  <img src="{{ product.image }}" alt="{{ product.title }}" title="{{ product.title }}" />
+
+  <h3>{{ product.title }}</h3>
+
+  <div class="rating">⭐ {{ product.rating }}</div>
+
+  <div class="price">
+    <span class="new">₹{{ product.price }}</span>
+    <span class="old">₹{{ product.oldPrice }}</span>
+  </div>
+
+  <button (click)="addToCart()">🛒 Add To Cart</button>
+</div>

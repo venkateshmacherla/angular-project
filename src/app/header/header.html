@@ -1,0 +1,28 @@
+<header class="header">
+  <div class="logo">
+    <h2>E-Commerce</h2>
+  </div>
+
+  <button class="menu-btn" (click)="toggleMenu()">☰</button>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search products..." [(ngModel)]="searchText" />
+    <button (click)="searchProduct()">🔍</button>
+  </div>
+
+  <nav class="nav-links" [class.active]="isMenuOpen">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/products" routerLinkActive="active">Products</a>
+    <a routerLink="/categories" routerLinkActive="active">Categories</a>
+    <a routerLink="/contact" routerLinkActive="active">Contact</a>
+  </nav>
+
+  <div class="actions">
+    <button class="login-btn">Login</button>
+
+    <button class="cart-btn">
+      🛒
+      <span class="cart-count">{{ cartCount }}</span>
+    </button>
+  </div>
+</header>
